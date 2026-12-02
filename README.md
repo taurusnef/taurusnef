@@ -1,16 +1,23 @@
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="taurusnef — Building useful digital products" width="100%" />
+  <img src="assets/profile-banner.svg" alt="NEFRANDO — Digital Product Builder & Creative Entrepreneur" width="100%" />
 </div>
 
 <p align="center">
-  <strong>Web development · Product thinking · Continuous learning</strong>
+  <strong> DIGITAL PRODUCT BUILDER &nbsp;·&nbsp; DEVELOPER &nbsp;·&nbsp; CREATIVE ENTREPRENEUR </strong><br/>
+  <sub>Design → Build → Ship</sub>
 </p>
-
-I enjoy turning practical ideas into focused web experiences — from learning tools and creative utilities to customer-facing portals. My approach is simple: make the interface clear, solve a real problem, and keep the code maintainable.
 
 ---
 
-## Selected work
+## 01 / About
+
+I'm Nefrando, a digital product builder who enjoys turning ideas into practical digital experiences.
+
+I work across software development, creative technology, digital business, and content creation — building useful applications, creative tools, and systems that solve real workflow problems.
+
+> I don't just explore ideas. I build things.
+
+## 02 / Selected Projects
 
 <table>
   <tr>
@@ -23,7 +30,7 @@ I enjoy turning practical ideas into focused web experiences — from learning t
     <td width="33%" valign="top">
       <img src="assets/projects/storybatch-studio-preview.svg" alt="StoryBatch Studio interface preview" width="100%" />
       <h3>StoryBatch Studio</h3>
-      <p>A browser-based batch editor for creating consistent 9:16 product content, with editable text layers, reusable presets, and ZIP export.</p>
+      <p>A browser-based batch editor for consistent 9:16 product content, with editable text layers, reusable presets, and ZIP export.</p>
       <sub>Next.js · React · JSZip · Canvas API</sub>
     </td>
     <td width="33%" valign="top">
@@ -35,31 +42,26 @@ I enjoy turning practical ideas into focused web experiences — from learning t
   </tr>
 </table>
 
-<sub>Preview artwork is an illustrative representation of each product interface, not a captured application screenshot. The Omisora preview uses sample data only. Project source repositories are currently private.</sub>
+<sub>Project preview artwork is illustrative, not a captured application screenshot. Omisora preview uses sample data. Project source repositories are currently private.</sub>
 
-## Technology
+## 03 / Toolkit
 
 <p>
-  <img src="https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Next.js-20201f?style=flat-square&logo=nextdotjs&logoColor=f2ebdd" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-20201f?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-20201f?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-20201f?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-20201f?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Node.js-20201f?style=flat-square&logo=nodedotjs&logoColor=7CCB5A" alt="Node.js" />
 </p>
 
-**Other tools and browser capabilities:** Canvas API · Local Storage · Web Speech API · JSZip · Git
+<sub>Also exploring: Canvas API · Local Storage · Web Speech API · JSZip · Git</sub>
 
-## GitHub activity
+## 04 / How I Work
 
-<p align="center">
-  <img src="profile/stats.svg" alt="GitHub public activity statistics" />
-  <img src="profile/top-langs.svg" alt="Public GitHub language distribution" />
-</p>
-
-<sub>Cards are refreshed automatically each day by GitHub Actions. They reflect public repository activity and language data only; private project repositories are excluded.</sub>
-
-## Current approach
+| 01 — DESIGN | 02 — BUILD | 03 — SHIP |
+|:--|:--|:--|
+| Shape the interface and user experience. | Turn designs into useful working products. | Launch, learn, and improve. |
 
 - Build around real workflows and practical needs.
 - Keep interfaces focused, accessible, and responsive.
@@ -69,5 +71,10 @@ I enjoy turning practical ideas into focused web experiences — from learning t
 ---
 
 <p align="center">
-  <sub>Thanks for visiting · <a href="https://github.com/taurusnef">github.com/taurusnef</a></sub>
+  <a href="https://nefrando-portfolio.vercel.app/">PORTFOLIO</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/taurusnef">GITHUB</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:taurus.nefrando@gmail.com">CONTACT</a>
 </p>
+<p align="center"><sub>NEFRANDO — DIGITAL PRODUCTS & CREATIVE SOLUTIONS</sub></p>
