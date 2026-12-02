@@ -13,7 +13,7 @@
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #4569A8;
+            fill: #ff5a1f;
             animation: fadeInAnimation 0.8s ease-in-out forwards;
           }
           @supports(-moz-appearance: auto) {
@@ -38,7 +38,7 @@
       }
     }
     .stat {
-      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #647084;
+      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #aaa69c;
     }
     @supports(-moz-appearance: auto) {
       /* Selector detects Firefox */
@@ -47,7 +47,7 @@
     .bold { font-weight: 700 }
     .lang-name {
       font: 400 11px "Segoe UI", Ubuntu, Sans-Serif;
-      fill: #647084;
+      fill: #aaa69c;
     }
     .stagger {
       opacity: 0;
@@ -59,7 +59,7 @@
     .lang-progress{
       animation: growWidthAnimation 0.6s ease-in-out forwards;
     }
-    .progress-background { fill: #ddd; }
+    .progress-background { fill: #55514a; }
     
           
 
@@ -99,9 +99,9 @@
           y="0.5"
           rx="4.5"
           height="99%"
-          stroke="#e4e2e2"
+          stroke="#55514a"
           width="299"
-          fill="#F7F8FA"
+          fill="#20201f"
           stroke-opacity="0"
         />
 
@@ -140,7 +140,7 @@
           y="0"
           width="239.9"
           height="8"
-          fill="#3178c6"
+          fill="#ff5a1f"
         />
       
         <rect
@@ -150,7 +150,7 @@
           y="0"
           width="15.75"
           height="8"
-          fill="#663399"
+          fill="#f2ebdd"
         />
       
         <rect
@@ -160,28 +160,28 @@
           y="0"
           width="14.34"
           height="8"
-          fill="#f1e05a"
+          fill="#aaa69c"
         />
       
       
     <g transform="translate(0, 25)">
       <g transform="translate(0, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#3178c6" />
+      <circle cx="5" cy="6" r="5" fill="#ff5a1f" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         TypeScript 95.96%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#663399" />
+      <circle cx="5" cy="6" r="5" fill="#f2ebdd" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         CSS 2.30%
       </text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
-      <circle cx="5" cy="6" r="5" fill="#f1e05a" />
+      <circle cx="5" cy="6" r="5" fill="#aaa69c" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         JavaScript 1.74%
       </text>
